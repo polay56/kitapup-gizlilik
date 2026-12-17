@@ -16,39 +16,43 @@
 <body>
 <!-- Keep in step with lib/privacy_policy.dart. -->
 <h1>KitapUp Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: 7 Aralık 2026</p>
-<p class="summary">Kısaca: Kitaplığın ve okuma kayıtların telefonunda kalır. Yalnızca hesap açıp kitap kulüplerini kullanırsan e-postan, görünen adın ve kulüpte paylaştıkların Google Firebase’de saklanır. Reklam, izleme veya veri satışı yoktur.</p>
+<p class="date">Son güncelleme: 17 Aralık 2026</p>
+<p class="summary">Kısaca: Kitaplığın ve okuma kayıtların telefonunda kalır. Yalnızca hesap açıp kitap kulüplerini kullanırsan e-postan, görünen adın ve kulüpte paylaştıkların Google Firebase’de saklanır. Reklam ve veri satışı yoktur.</p>
 
 <h2>1. Kapsam ve veri sorumlusu</h2>
 <p>Bu politika, KitapUp mobil uygulamasını kullanırken hangi kişisel verilerin işlendiğini, neden işlendiğini ve bu veriler üzerindeki haklarını açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu POLAY PRODÜKSİYON’dur.</p>
 <p>KitapUp’ı hesap açmadan kullanabilirsin. Hesap yalnızca kitap kulüpleri ve kulüp bildirimleri için gereklidir.</p>
 
 <h2>2. Yalnızca cihazında tutulan bilgiler</h2>
-<p>Aşağıdaki bilgiler telefonunun uygulamaya ayrılmış alanında saklanır; bize veya başka bir sunucuya gönderilmez:</p>
+<p>Aşağıdaki bilgiler telefonunun uygulamaya ayrılmış alanında saklanır ve bize gönderilmez. Telefonunda Google yedeklemesi açıksa Android bu bilgilerin bir kopyasını kendi Google hesabındaki yedeğe ekleyebilir; bu yedeğe biz erişemeyiz:</p>
 <ul>
   <li>Kitaplığındaki kitaplar, okuma durumları, notlar ve okuma günlüğün</li>
   <li>Okuma süreleri, hedeflerin, profil adın ve tema tercihin</li>
   <li>Okuma hatırlatıcısı saatleri ve ana ekran aracındaki bilgiler</li>
-  <li>Kulüplerde gizlediğin mesajlar ve kişiler, okundu bilgileri</li>
+  <li>Kulüplerde gizlediğin mesajlar ve okundu bilgileri</li>
 </ul>
 
 <h2>3. KitapUp hesabı açarsan</h2>
-<p>Hesap oluşturduğunda ve kulüpleri kullandığında aşağıdaki bilgiler Google Firebase (Authentication, Cloud Firestore, Cloud Messaging) sunucularında saklanır:</p>
+<p>Hesap oluşturduğunda ve kulüpleri kullandığında aşağıdaki bilgiler Google Firebase (Authentication, Cloud Firestore) sunucularında saklanır:</p>
 <ul>
   <li>E-posta adresin ve görünen adın; şifren yalnızca Firebase tarafından şifrelenmiş olarak tutulur, biz göremeyiz</li>
   <li>Oluşturduğun veya katıldığın kulüpler ve üyeliklerin</li>
   <li>Kulüp sohbetine ve özel sohbetlere yazdığın mesajlar ve paylaştığın kitaplar</li>
   <li>Oluşturduğun anketler ve verdiğin oylar</li>
+  <li>Ortak okuma planları, kulüple paylaşmayı seçtiğin sayfa ve bölüm yorumların. Sayfanı üyeler, yorumlarını ilgili hedefe ulaştığını bildiren üyeler görür. Sayfa paylaşımını kaldırmak yorumlarını silmez.</li>
   <li>Kulüp üyeleriyle paylaşmayı seçtiğin kitap listesi (kitap adı, yazar, okuma durumu). Görünürlüğü “gizli” yaparsan liste paylaşılmaz.</li>
-  <li>Kulüp mesajı bildirimlerini açarsan cihazına ait bildirim jetonu</li>
-  <li>Bir mesajı bildirdiğinde: bildirimi yapan hesabın kimliği, mesajın metni ve gönderenin hesap kimliği. Kulüp sohbetinden bildirilen mesajın metni ve gönderenin adı, bildirimi yapanın kimliği olmadan kulüp kurucusuna da gösterilir.</li>
+  <li>Engellediğin kişilerin listesi. Bu listeyi yalnızca sen görürsün; engellediğin kişiye bildirilmez.</li>
+  <li>KitapUp 1.0.14 ve önceki sürümlerde kulüp bildirimlerini açtıysan cihazına ait bildirim jetonu. Yeni sürümler bu jetonu toplamaz ve ilk açılışta siler.</li>
+  <li>Bir mesajı veya kişiyi bildirdiğinde: bildirimi yapan hesabın kimliği, bildirilen hesabın kimliği ve mesajın metni ya da seçtiğin sebep ile açıklaman. Kulüp sohbetinden bildirilen mesajın metni ve gönderenin adı, bildirimi yapanın kimliği olmadan kulüp kurucusuna da gösterilir.</li>
 </ul>
 
 <h2>4. Kamera, çeviri ve kitap araması</h2>
 <ul>
   <li>Kamera yalnızca kitap barkodunu okumak için, sen açtığında kullanılır. Görüntü cihazda işlenir; fotoğraf kaydedilmez ve gönderilmez.</li>
   <li>Kitap açıklamalarının Türkçeye çevrilmesi Google ML Kit ile cihaz üzerinde yapılır. Dil modelleri ilk kullanımda Google’dan indirilir.</li>
+  <li>Barkod okuma, dil algılama ve çeviri için kullanılan Google ML Kit; görüntüyü veya metni göndermez, ancak Google’a cihaz modeli, işletim sistemi ve uygulama sürümü, kuruluma özel bir kimlik, çalışma süresi ve hata kodları gibi teknik bilgiler iletir. Google bunları sorun giderme ve kullanım istatistiği için kullanır; seni tanımlamayı amaçlamaz.</li>
   <li>Kitap ararken veya barkod okuttuğunda arama metni ya da ISBN; kitap bilgisi, kapak ve özet almak için Google Books, Open Library, Vikipedi ve Wikidata’ya gönderilir. Bu hizmetler, isteğin geldiği IP adresini kendi politikalarına göre görebilir.</li>
+  <li>“Fiyat ve satın alma” bölümünü açtığında kitabın adı, yazarı ya da ISBN’i; fiyatı göstermek için Google Books, Kitapyurdu ve BKM Kitap’a gönderilir. Bu siteler de isteğin geldiği IP adresini kendi politikalarına göre görebilir.</li>
   <li>Fiyat karşılaştırmasındaki mağaza bağlantıları tarayıcında açılır; oradan sonrası ilgili sitenin politikasına tabidir.</li>
 </ul>
 
@@ -61,11 +65,11 @@
 </ul>
 
 <h2>6. Hukuki sebep</h2>
-<p>Hesap ve kulüp verileri, kullandığın hizmetin sunulması için sözleşmenin kurulması ve ifası (KVKK m.5/2-c) sebebine; içerik bildirimleri meşru menfaat (KVKK m.5/2-f) sebebine; bildirim jetonu ise bildirimleri açarken verdiğin açık rızaya dayanır. Rızanı bildirimleri kapatarak istediğin zaman geri alabilirsin.</p>
+<p>Hesap ve kulüp verileri, kullandığın hizmetin sunulması için sözleşmenin kurulması ve ifası (KVKK m.5/2-c) sebebine; içerik ve kişi bildirimleri ile engelleme listesi, kullanıcıların güvenliği için meşru menfaat (KVKK m.5/2-f) sebebine dayanır.</p>
 
 <h2>7. Kimlerle paylaşılır, yurt dışına aktarım</h2>
-<p>KitapUp reklam göstermez, analiz veya izleme aracı kullanmaz ve verilerini satmaz ya da pazarlama için kimseyle paylaşmaz.</p>
-<p>Hesap ve kulüp verileri, hizmet sağlayıcımız Google LLC’nin Firebase altyapısında saklanır. Bu sunucular Türkiye dışında olabilir; hesap açarak bu aktarıma KVKK m.9 kapsamında açık rıza vermiş olursun. Kulüp mesajların ve paylaştığın kitap listesi yalnızca o kulübün üyelerine, özel mesajların yalnızca karşı tarafa görünür.</p>
+<p>KitapUp reklam göstermez, seni izlemez, verilerini satmaz ve pazarlama için kimseyle paylaşmaz. Kendi analiz aracımız yoktur; 4. bölümde anlatılan Google ML Kit bileşenleri Google’a sınırlı teknik bilgi iletir.</p>
+<p>Hesap ve kulüp verileri, hizmet sağlayıcımız Google’ın Firebase altyapısında saklanır. Bu sunucular Türkiye dışında olabilir. Hesap açarken bu aktarım için onayın ayrıca istenir; onay vermezsen hesap açılmaz, uygulamanın geri kalanını hesapsız kullanabilirsin. Aktarım hakkında bilgi almak veya onayını geri çekmek için bize yazabilir ya da hesabını silebilirsin. Kulüp mesajların ve paylaştığın kitap listesi yalnızca o kulübün üyelerine, özel mesajların yalnızca karşı tarafa görünür.</p>
 <p>Yasal bir yükümlülük olduğunda veriler yetkili kamu kurumlarıyla paylaşılabilir.</p>
 
 <h2>8. Saklama süresi</h2>
@@ -73,8 +77,8 @@
   <li>Cihazdaki bilgiler, sen silene veya uygulamayı kaldırana kadar kalır.</li>
   <li>Hesap bilgileri, hesabın silinene kadar saklanır.</li>
   <li>Kulüp mesajları sen ya da kulüp kurucusu silene kadar kulüpte kalır. Bir kulüpten ayrıldığında üyeliğin kaldırılır ve paylaştığın kitap listesi artık hiçbir üyeye gösterilmez; hesabın silindiğinde tamamen silinir.</li>
-  <li>Bildirim jetonu, bildirimleri kapattığında veya hesaptan çıktığında silinir; geçersiz hâle gelen jetonlar otomatik silinir.</li>
-  <li>İçerik bildirimleri, inceleme tamamlanana kadar ve en fazla bir yıl saklanır. Kulüp kurucusunun listesindeki bildirimler, kurucu bildirimi kapattığında, mesajı kaldırdığında veya kulüp kapandığında, her durumda en geç bir yıl sonra silinir.</li>
+  <li>Engelleme listen, sen engeli kaldırana veya hesabını silene kadar saklanır. Eski sürümlerden kalan bildirim jetonu, uygulama güncellendiğinde ya da hesabın silindiğinde silinir.</li>
+  <li>İçerik ve kişi bildirimleri, inceleme tamamlanana kadar ve en fazla bir yıl saklanır. Kulüp kurucusunun listesindeki bildirimler, kurucu bildirimi kapattığında, mesajı kaldırdığında veya kulüp kapandığında, her durumda en geç bir yıl sonra silinir.</li>
 </ul>
 
 <h2>9. Verilerini nasıl yönetirsin</h2>
@@ -82,13 +86,14 @@
   <li>Kitap, not ve okuma kayıtlarını uygulama içinden silebilir, “Yedeği dosyaya kaydet” ile bir kopyasını alabilirsin.</li>
   <li>Kulüp mesajlarını uzun basıp silebilir, kitaplık görünürlüğünü değiştirebilir veya kulüpten ayrılabilirsin.</li>
   <li>Kulüp bildirimlerini Profil &gt; Bildirimler’den kapatabilirsin.</li>
+  <li>Bir kişiyi, mesajına uzun basarak, üye listesinden veya özel sohbetten engelleyebilir ya da bildirebilirsin. Engeli Kitap Kulüpleri ekranındaki göz simgesinden kaldırabilirsin.</li>
 </ul>
 
 <h2 id="hesap-silme">Hesap silme</h2>
 <p>Ayrı sayfa: <a href="hesap-silme.html">KitapUp hesap silme</a></p>
 <p><b>Uygulamadan:</b> KitapUp’ta Profil &gt; KitapUp hesabı &gt; “Hesabımı sil”e dokun ve şifrenle onayla. Hesabın hemen silinir.</p>
-<p><b>Silinenler:</b> e-posta adresin, görünen adın ve hesabın; üyesi olduğun kulüplerdeki mesajların, özel mesajların ve anket oyların; kulüplerle paylaştığın kitap listesi ve üyeliklerin; bildirim için kayıtlı cihazların. Kurucusu olduğun kulüpler en eski üyeye devredilir, tek üyesi olduğun kulüpler kapatılır.</p>
-<p><b>Silinmeyenler:</b> Telefonundaki kitapların, notların ve okuma kayıtların (uygulamayı kaldırınca silinir). İncelemedeki içerik bildirimleri en fazla bir yıl saklanır.</p>
+<p><b>Silinenler:</b> e-posta adresin, görünen adın ve hesabın; üyesi olduğun kulüplerdeki mesajların, özel mesajların, anket oyların, ortak okuma yorumların ve paylaştığın sayfalar; kulüplerle paylaştığın kitap listesi ve üyeliklerin; engellediğin kişilerin listesi ve bildirim kayıtların. Kurucusu olduğun kulüpler en eski üyeye devredilir, tek üyesi olduğun kulüpler kapatılır.</p>
+<p><b>Silinmeyenler:</b> Telefonundaki kitapların, notların ve okuma kayıtların (uygulamayı kaldırınca silinir). Kulüpler için açtığın anketler ve okuma planları, adın olmadan kulüpte kalır. İncelemedeki bildirimler en fazla bir yıl saklanır.</p>
 <p><b>Uygulamaya erişemiyorsan</b> veya daha önce ayrıldığın kulüplerde kalan mesajların da silinsin istiyorsan, hesabına kayıtlı e-posta adresinden <a href="mailto:polay1453@gmail.com">polay1453@gmail.com</a> adresine “KitapUp hesap silme” konulu bir e-posta gönder. Talebin en geç 30 gün içinde yerine getirilir.</p>
 
 <h2>10. KVKK kapsamındaki hakların</h2>
